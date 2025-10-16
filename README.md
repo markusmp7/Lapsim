@@ -1,2 +1,1 @@
-# Lapsim
-Laptime Simulation
+# QSSlapsim

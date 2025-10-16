@@ -1,0 +1,3 @@
+- Formeln Froiser überprüfen
+- Brake_Force durch Moment ersetzen
+- Programm für neue Strecken
