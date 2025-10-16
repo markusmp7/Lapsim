@@ -1,6 +1,0 @@
-parameters Chassis sim
-Mass
-InertiaX - CogZ DAQ Plot
-InertiaZ
-Wheelbase
-

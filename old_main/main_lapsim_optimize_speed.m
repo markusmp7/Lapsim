@@ -7,7 +7,7 @@ run('matlab_settings');
 sim = lapsim();
 
 % edit:
-e_car = parameterfile2struct('ev_4WD_PT21_froiser_final');
+e_car = parameterfile2struct('PT22_AWD_Tankia25');
 e_car.Mass = 140+80;
 
 ziel_verbrauch = 5.5; %kWh
